@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: black-sector-evolution
+    runtime: python
+    plan: free
+    region: virginia
+    buildCommand: pip install -r requirements.txt && python tools/build.py && python tools/package.py
+    startCommand: python server/app.py
+    healthCheckPath: /health

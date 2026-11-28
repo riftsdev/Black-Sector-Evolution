@@ -1,0 +1,104 @@
+<canvas id="cv"></canvas>
+<div id="ads">
+  <div id="adsv"></div>
+  <div id="adsm"></div>
+  <svg id="adsr" viewBox="-50 -50 100 100"></svg>
+</div>
+<div id="hud">
+  <div id="mm">
+    <canvas id="mc" width="124" height="124" style="border-radius: 50%"></canvas
+    ><b>N</b>
+  </div>
+  <div id="top">
+    <div id="scr">
+      <span>BLACK SECTOR</span><b id="s0" style="color: var(--a)">0</b
+      ><b id="s1" style="color: var(--b)">0</b><span>OPFOR</span>
+    </div>
+    <div id="tm">1:55</div>
+    <div id="cp"></div>
+    <div id="ob">OBJETIVO: ELIMINAR A EQUIPE INIMIGA</div>
+  </div>
+  <div id="kf"></div>
+  <div id="fp"></div>
+  <div id="st">
+    <svg viewBox="0 0 24 24" style="color: var(--a)">
+      <path
+        d="M12 21C5 15 3 11 3 8a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 3-2 7-9 13z"
+      /></svg
+    ><span id="hp">100</span>
+    <div class="bar"><i id="hb"></i></div>
+    <svg viewBox="0 0 24 24" style="color: var(--b)">
+      <path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z" /></svg
+    ><span id="ar">75</span>
+    <div class="bar"><i id="ab" style="background: var(--b)"></i></div>
+  </div>
+  <div id="am">
+    <div id="wn"></div>
+    <b id="a0">30</b><span id="a1">/90</span>
+  </div>
+  <div id="xh"></div>
+  <svg id="hm" viewBox="0 0 24 24">
+    <path d="M5 5l5 5M19 5l-5 5M5 19l5-5M19 19l-5-5" />
+  </svg>
+  <div id="di"></div>
+  <div id="bn"></div>
+  <div
+    class="tb"
+    data-k="fire"
+    style="
+      right: calc(26px + env(safe-area-inset-right, 0px));
+      bottom: 70px;
+      width: 88px;
+      height: 88px;
+      border-color: var(--a);
+    "
+  >
+    <svg viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="3" />
+      <circle cx="12" cy="12" r="9" />
+    </svg>
+  </div>
+  <div class="tb" data-k="aim" style="right: 130px; bottom: 130px">
+    <svg viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="6" />
+      <path d="M12 2v5M12 17v5M2 12h5M17 12h5" />
+    </svg>
+  </div>
+  <div class="tb" data-k="jump" style="right: 130px; bottom: 60px">
+    <svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6" /></svg>
+  </div>
+  <div class="tb" data-k="crouch" style="right: 200px; bottom: 20px">
+    <svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></svg>
+  </div>
+  <div class="tb" data-k="reload" style="right: 210px; bottom: 95px">
+    <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3-6.2M20 4v5h-5" /></svg>
+  </div>
+  <div class="tb" data-k="sh" style="right: 20px; top: 70px">
+    <svg viewBox="0 0 24 24"><path d="M4 8h14l-4-4M20 16H6l4 4" /></svg>
+  </div>
+  <div class="tb" data-k="wpn" style="left: 30px; top: 170px">
+    <svg viewBox="0 0 24 24"><path d="M3 11h12l3-3h3v4h-4v3H9v-3" /></svg>
+  </div>
+</div>
+<div id="jb"><i></i></div>
+<div id="menu">
+  <div id="pn"></div>
+  <div id="visual"></div>
+</div>
+<div id="pause">
+  <div>PAUSADO</div>
+  <div class="cta" id="rs" style="font-size: 24px; width: 220px">CONTINUAR</div>
+  <div
+    class="mi"
+    id="qt"
+    style="width: 200px; justify-content: center; margin-top: 10px"
+  >
+    MENU
+  </div>
+</div>
+<div id="end">
+  <div id="et"></div>
+  <div class="cta" id="eb" style="font-size: 24px; width: 240px">
+    VOLTAR AO MENU
+  </div>
+</div>

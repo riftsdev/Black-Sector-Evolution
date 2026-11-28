@@ -1,0 +1,379 @@
+:root {
+  --a: #f0a82c;
+  --w: #e9ecef;
+  --b: #4fb3e8;
+  --r: #e5533d;
+  --g: #14171b;
+  color-scheme: dark;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0b0d0f;
+  color: var(--w);
+  font:
+    600 16px Rajdhani,
+    "Arial Narrow",
+    Impact,
+    sans-serif;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#cv {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#menu,
+#pause,
+#end {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  z-index: 9;
+}
+#menu {
+  background:
+    linear-gradient(90deg, #0b0d0f 30%, #0b0d0f00 62%),
+    var(--bg) right center/auto 100% no-repeat #0b0d0f;
+}
+#pn {
+  padding: 6vh 5vw;
+  width: min(440px, 90vw);
+  box-sizing: border-box;
+  overflow: auto;
+}
+.logo {
+  font: 700 clamp(40px, 8vh, 64px) / 0.86 Rajdhani;
+  letter-spacing: 0.02em;
+  margin-bottom: 4vh;
+}
+.logo i {
+  display: block;
+  color: var(--a);
+  font-style: normal;
+}
+.mi {
+  border: 1px solid #fff3;
+  background: #0b0d0fa0;
+  padding: 0.55em 0.9em;
+  margin: 0 0 8px;
+  font-size: clamp(18px, 3.2vh, 26px);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  clip-path: polygon(0 0, 100% 0, 100% 70%, 96% 100%, 0 100%);
+}
+.mi.on,
+.mi:hover {
+  border-color: var(--a);
+  background: #f0a82c26;
+  color: var(--a);
+}
+.mi.lk {
+  opacity: 0.4;
+  cursor: default;
+}
+.mi small {
+  font-size: 0.55em;
+  align-self: center;
+  letter-spacing: 0.1em;
+}
+.cta {
+  background: var(--a);
+  color: #14171b;
+  text-align: center;
+  padding: 0.5em;
+  font-size: 24px;
+  cursor: pointer;
+  clip-path: polygon(4% 0, 100% 0, 96% 100%, 0 100%);
+  margin-top: 14px;
+}
+.bar {
+  height: 5px;
+  background: #fff2;
+  margin: 3px 0 12px;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  background: var(--a);
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #fff2;
+  padding: 0.5em 0;
+  gap: 12px;
+}
+.row input {
+  accent-color: var(--a);
+  width: 46%;
+}
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  display: none;
+  padding: env(safe-area-inset-top, 0) 0 0;
+}
+#hud > * {
+  position: absolute;
+}
+#mm {
+  left: 16px;
+  top: 16px;
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  border: 2px solid #fff6;
+  background: #0b0d0f80;
+}
+#mm b {
+  position: absolute;
+  left: 50%;
+  top: -1px;
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: var(--a);
+}
+#top {
+  left: 50%;
+  top: 10px;
+  transform: translateX(-50%);
+  text-align: center;
+}
+#scr {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #0b0d0f88;
+  padding: 2px 18px;
+  font-size: 20px;
+  border-bottom: 2px solid var(--a);
+  clip-path: polygon(0 0, 100% 0, 97% 100%, 3% 100%);
+}
+#scr b {
+  font-size: 30px;
+}
+#tm {
+  font-size: 22px;
+  background: #0b0d0f88;
+  display: inline-block;
+  padding: 0 14px;
+}
+#cp {
+  width: 230px;
+  height: 18px;
+  margin: 4px auto 0;
+  position: relative;
+  overflow: hidden;
+  font-size: 13px;
+  color: #fffc;
+  -webkit-mask: linear-gradient(90deg, #0000, #000 25%, #000 75%, #0000);
+}
+#cp span {
+  position: absolute;
+  top: 0;
+  width: 24px;
+  text-align: center;
+}
+#ob {
+  font-size: 13px;
+  color: var(--a);
+  letter-spacing: 0.08em;
+}
+#kf {
+  right: 16px;
+  top: 14px;
+  text-align: right;
+  font-size: 17px;
+}
+#kf div {
+  background: #0b0d0f88;
+  padding: 1px 10px;
+  margin-bottom: 3px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  align-items: center;
+}
+#kf svg {
+  width: 18px;
+  height: 18px;
+}
+#st {
+  left: 18px;
+  bottom: 16px;
+  display: grid;
+  grid-template-columns: 22px 52px 140px;
+  gap: 2px 8px;
+  align-items: center;
+  font-size: 26px;
+  background: linear-gradient(90deg, #0b0d0f99, #0000);
+  padding: 8px 24px 8px 8px;
+}
+#st svg {
+  width: 22px;
+  height: 22px;
+}
+#st .bar {
+  margin: 0;
+}
+#am {
+  right: calc(18px + env(safe-area-inset-right, 0px));
+  bottom: 16px;
+  text-align: right;
+  line-height: 1;
+  background: linear-gradient(270deg, #0b0d0f99, #0000);
+  padding: 8px 8px 8px 30px;
+}
+#am b {
+  font-size: 64px;
+  color: #fff;
+}
+#am span {
+  font-size: 26px;
+  opacity: 0.7;
+}
+#am div {
+  font-size: 14px;
+  color: var(--a);
+  letter-spacing: 0.1em;
+}
+#xh {
+  left: 50%;
+  top: 50%;
+}
+#xh i {
+  position: absolute;
+  background: #fff;
+  box-shadow: 0 0 2px #000;
+}
+#hm {
+  left: 50%;
+  top: 50%;
+  width: 26px;
+  height: 26px;
+  margin: -13px;
+  opacity: 0;
+  color: #fff;
+}
+#di {
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+}
+#di i {
+  position: absolute;
+  left: -110px;
+  top: -110px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border-top: 6px solid var(--r);
+  clip-path: polygon(25% 0, 75% 0, 60% 30%, 40% 30%);
+  transition: opacity 1s;
+}
+#bn {
+  left: 50%;
+  top: 26%;
+  transform: translateX(-50%);
+  font-size: 44px;
+  color: var(--a);
+  text-align: center;
+  text-shadow: 0 2px 8px #000;
+}
+#fp {
+  left: 170px;
+  top: 20px;
+  font-size: 13px;
+  opacity: 0.7;
+}
+.tb {
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: 2px solid #fff9;
+  background: #14171b55;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}
+.tb svg {
+  width: 28px;
+  height: 28px;
+}
+#jb {
+  position: fixed;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 2px solid #fff6;
+  display: none;
+  margin: -55px;
+}
+#jb i {
+  position: absolute;
+  left: 35px;
+  top: 35px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fffa;
+}
+#ads {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  display: none;
+}
+#ads > div {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+#adsv {
+  background: radial-gradient(
+    circle at 50% 50%,
+    transparent 36vmin,
+    rgba(0, 0, 0, 0.5) 92vmin
+  );
+}
+#adsr {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 90vmin;
+  height: 90vmin;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+}
+#pause,
+#end {
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: #000b;
+  display: none;
+  font-size: 36px;
+  text-align: center;
+}
