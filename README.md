@@ -1,5 +1,7 @@
 # BLACK SECTOR — EVOLUTION
 
+[Jogar no Safari ou PC](https://black-sector-evolution.onrender.com/) · [Baixar ZIP editável](https://black-sector-evolution.onrender.com/downloads/BLACK-SECTOR-EVOLUTION.zip) · [Baixar HTML](https://black-sector-evolution.onrender.com/downloads/BLACK-SECTOR-EVOLUTION.html)
+
 Jogo de tiro em primeira e terceira pessoa derivado do Black Sector original. Oito operadores disputam quatro arenas. O servidor permite mata-mata online em equipes de até quatro pessoas. O modo offline inclui bots, dominação, todos contra todos, treinamento e a eliminação por rodadas do original.
 
 ## Jogar no computador ou iPhone
@@ -17,7 +19,7 @@ python tools/package.py
 python server/app.py
 ```
 
-Abra **http://localhost:8080** no PC. Na mesma rede Wi-Fi, abra no iPhone o endereço do PC seguido de **:8080**. Entre em **Lobby → Sala online 4v4** nos dois aparelhos, use o mesmo código e toque em **Conectar à sala**. Ao abrir o jogo diretamente pelo servidor, o endereço da sala é preenchido automaticamente. No HTML baixado, informe o endereço HTTPS do servidor público. O primeiro jogador aguarda o segundo. A sala aceita até oito pessoas.
+Abra **http://localhost:8080** no PC. Na mesma rede Wi-Fi, abra no iPhone o endereço do PC seguido de **:8080**. Entre em **Lobby → Sala online 4v4** nos dois aparelhos, use o mesmo código e toque em **Conectar à sala**. Ao abrir o jogo diretamente pelo servidor, o endereço da sala é preenchido automaticamente. No HTML baixado, o jogo sugere o servidor público da Evolution. O primeiro jogador aguarda o segundo. A sala aceita até oito pessoas.
 
 A variável PORT define a porta. O arquivo render.yaml configura um serviço web Python gratuito no Render. O mesmo serviço entrega o jogo, o ZIP e o WebSocket. Os caminhos de download são /downloads/BLACK-SECTOR-EVOLUTION.zip e /downloads/BLACK-SECTOR-EVOLUTION.html.
 

@@ -18,6 +18,10 @@ Antes das alterações, o HTML enviado abriu no Chromium com as duas dependênci
 | Modelos | Os oito arquivos GLB reabriram no Blender 4.3.2. Cada um apresentou uma armadura com 14 ossos e sete ações. |
 | Controle | Eixos, mira e disparo passaram com entradas sintéticas no mapeamento padrão. O teste físico de Bluetooth continua pendente. |
 
+## Publicação e rede externa
+
+O serviço gratuito black-sector-evolution.onrender.com respondeu ao endpoint de saúde por HTTPS e entregou o HTML e um ZIP íntegro. A suíte de protocolo foi repetida contra o endereço público, com oito conexões WebSocket independentes pela internet. Foram confirmados quatro lugares por equipe, recusa do nono cliente, isolamento de salas, transmissão de movimento, disparo, explosão da granada e reutilização da vaga após a saída. O teste usou clientes automatizados fora do servidor. A sessão com oito jogadores humanos e diferentes operadoras segue pendente.
+
 ## Medição gráfica
 
 Em Chromium headless com SwiftShader, Setor 07, oito combatentes, viewport de 844 × 390 e qualidade baixa, uma coleta de 120 intervalos de quadro registrou média de 46,5 FPS, mediana de 16,7 ms e percentil 95 de 33,4 ms. Na amostra final, o renderizador indicava escala 0,60, 58 chamadas de desenho e 35.822 triângulos. Essa é uma medição por software no ambiente de desenvolvimento. O perfil de toque reproduz o tamanho da tela. O desempenho da GPU do iPhone 13 e a meta de 60 FPS ainda requerem medição no aparelho.

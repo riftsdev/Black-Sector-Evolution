@@ -245,8 +245,8 @@ function menu(s = "home") {
     districts[S.map][1] +
     "</span><span>BLACK SECTOR · EVOLUTION</span></footer></div>";
   p.innerHTML = html;
-  if (page === "online" && /^https?:$/.test(location.protocol))
-    $("#endpoint").value = location.origin;
+  if (page === "online")
+    $("#endpoint").value = /^https?:$/.test(location.protocol) ? location.origin : "https://black-sector-evolution.onrender.com";
   if (page === "operators" || page === "lobby") showPreview();
   else hidePreview();
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
